@@ -2,6 +2,7 @@
 	"contains": [
 		"Packages/DriverEngineering",
 		"include/PS230D30SA",
+		"targets/M72OD20R_PVD",
 		"targets/PS230D30SA"
 	]
 }
