@@ -2,7 +2,7 @@
 	"devName": "M72OD20R_PVD",
 	"devManId": 10000,
 	"frameWorkVerA": 0,
-	"frameWorkVerB": 125,
+	"frameWorkVerB": 126,
 	"description": "M72OD20R - LOW POWER TEST",
 	"frameworkSize": 80128,
 	"periphInfo": {
