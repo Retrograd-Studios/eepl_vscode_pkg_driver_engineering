@@ -1,10 +1,10 @@
 {
-	"pkgName": "DriverEngineering",
-	"label": "[0.0.3]",
-	"file": "DriverEngineering_v0_0_3",
-	"toolchain": "0.9.20",
-	"description": "Moderon DriverEngineering",
-	"ver": "0.0.3",
-	"repo": "https://github.com/Retrograd-Studios/eepl_vscode_pkg_driver_engineering/raw/main/versions.json",
-	"archive": "https://github.com/Retrograd-Studios/eepl_vscode_pkg_driver_engineering/raw/v0_0_3/.eec.zip"
+			"pkgName": "DriverEngineering",
+			"label": "[0.0.4]",
+			"file": "DriverEngineering_v0_0_4",
+			"toolchain": "0.9.20",
+			"description": "Moderon DriverEngineering",
+			"ver": "0.0.4",
+			"repo": "https://github.com/Retrograd-Studios/eepl_vscode_pkg_driver_engineering/raw/main/versions.json",
+			"archive": "https://github.com/Retrograd-Studios/eepl_vscode_pkg_driver_engineering/raw/v0_0_4/.eec.zip"
 }
